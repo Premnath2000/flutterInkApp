@@ -1,4 +1,4 @@
-# sampledraw
+# FLUTTER INK APP
 
 A new Flutter project.
 
